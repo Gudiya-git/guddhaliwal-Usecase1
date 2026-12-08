@@ -1,0 +1,27 @@
+source_file,source_column,target_table,target_column,data_type,transformation_logic
+products.csv,product_id,products_bronze,product_id,str,copy as-is (snake_case column name)
+products.csv,product_name,products_bronze,product_name,str,copy as-is (snake_case column name)
+products.csv,category,products_bronze,category,str,copy as-is (snake_case column name)
+products.csv,unit_cost,products_bronze,unit_cost,int64,copy as-is (snake_case column name)
+products.csv,<system>,products_bronze,_source_file,string,constant: source file name
+products.csv,<system>,products_bronze,_run_id,string,constant: pipeline run_id
+products.csv,<system>,products_bronze,_ingested_at,string,current timestamp
+sales.csv,transaction_id,sales_bronze,transaction_id,str,copy as-is (snake_case column name)
+sales.csv,customer_id,sales_bronze,customer_id,str,copy as-is (snake_case column name)
+sales.csv,product_id,sales_bronze,product_id,str,copy as-is (snake_case column name)
+sales.csv,store_id,sales_bronze,store_id,str,copy as-is (snake_case column name)
+sales.csv,sale_date,sales_bronze,sale_date,str,copy as-is (snake_case column name)
+sales.csv,quantity,sales_bronze,quantity,float64,copy as-is (snake_case column name)
+sales.csv,unit_price,sales_bronze,unit_price,float64,copy as-is (snake_case column name)
+sales.csv,discount_pct,sales_bronze,discount_pct,float64,copy as-is (snake_case column name)
+sales.csv,total_amount,sales_bronze,total_amount,str,copy as-is (snake_case column name)
+sales.csv,<system>,sales_bronze,_source_file,string,constant: source file name
+sales.csv,<system>,sales_bronze,_run_id,string,constant: pipeline run_id
+sales.csv,<system>,sales_bronze,_ingested_at,string,current timestamp
+stores.csv,store_id,stores_bronze,store_id,str,copy as-is (snake_case column name)
+stores.csv,store_name,stores_bronze,store_name,str,copy as-is (snake_case column name)
+stores.csv,region,stores_bronze,region,str,copy as-is (snake_case column name)
+stores.csv,city,stores_bronze,city,str,copy as-is (snake_case column name)
+stores.csv,<system>,stores_bronze,_source_file,string,constant: source file name
+stores.csv,<system>,stores_bronze,_run_id,string,constant: pipeline run_id
+stores.csv,<system>,stores_bronze,_ingested_at,string,current timestamp

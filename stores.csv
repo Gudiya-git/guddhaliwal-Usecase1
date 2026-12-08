@@ -1,0 +1,6 @@
+store_id,store_name,region,city
+S01,Downtown,north,Chicago
+S02,Mall,SOUTH,Houston
+S03,Airport,East ,Boston
+S04,Suburb,west,Seattle
+S05,Online,North,Chicago

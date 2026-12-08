@@ -1,0 +1,366 @@
+{
+  "summary": "By product_name, 'Laptop' leads on total_amount with 85,648.32 (35% of the shown total). By category, 'Electronics' leads on total_amount with 217,474.69 (89% of the shown total). By store_name, 'Suburb' leads on total_amount with 65,565.05 (27% of the shown total). By region, 'North' leads on total_amount with 89,081.71 (37% of the shown total). Peak month by total_amount was 2025-08 (38,024.72).",
+  "queries": [
+    {
+      "sql": "SELECT * EXCLUDE (pk_gold_id) FROM gold_sales_by_product_name ORDER BY total_amount DESC LIMIT 15",
+      "columns": [
+        "product_name",
+        "total_amount",
+        "total_quantity",
+        "avg_unit_price",
+        "avg_discount_pct",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "product_name": "Laptop",
+          "total_amount": 85648.32,
+          "total_quantity": 90,
+          "avg_unit_price": 1062.75,
+          "avg_discount_pct": 6.5,
+          "transaction_count": 30
+        },
+        {
+          "product_name": "Phone",
+          "total_amount": 66533.17,
+          "total_quantity": 116,
+          "avg_unit_price": 614.18,
+          "avg_discount_pct": 6.4,
+          "transaction_count": 43
+        },
+        {
+          "product_name": "Tablet",
+          "total_amount": 38754.58,
+          "total_quantity": 102,
+          "avg_unit_price": 383.63,
+          "avg_discount_pct": 3.0,
+          "transaction_count": 30
+        },
+        {
+          "product_name": "Monitor",
+          "total_amount": 17252.79,
+          "total_quantity": 83,
+          "avg_unit_price": 230.66,
+          "avg_discount_pct": 7.32,
+          "transaction_count": 28
+        },
+        {
+          "product_name": "Headphones",
+          "total_amount": 9285.83,
+          "total_quantity": 104,
+          "avg_unit_price": 93.18,
+          "avg_discount_pct": 4.31,
+          "transaction_count": 36
+        },
+        {
+          "product_name": "Jacket",
+          "total_amount": 6323.14,
+          "total_quantity": 99,
+          "avg_unit_price": 69.76,
+          "avg_discount_pct": 6.29,
+          "transaction_count": 35
+        },
+        {
+          "product_name": "Coffee Maker",
+          "total_amount": 5860.39,
+          "total_quantity": 104,
+          "avg_unit_price": 62.55,
+          "avg_discount_pct": 6.82,
+          "transaction_count": 33
+        },
+        {
+          "product_name": "Blender",
+          "total_amount": 3780.19,
+          "total_quantity": 90,
+          "avg_unit_price": 45.37,
+          "avg_discount_pct": 6.33,
+          "transaction_count": 30
+        },
+        {
+          "product_name": "Sneakers",
+          "total_amount": 3556.53,
+          "total_quantity": 70,
+          "avg_unit_price": 53.64,
+          "avg_discount_pct": 5.89,
+          "transaction_count": 28
+        },
+        {
+          "product_name": "Jeans",
+          "total_amount": 3494.72,
+          "total_quantity": 120,
+          "avg_unit_price": 30.61,
+          "avg_discount_pct": 5.13,
+          "transaction_count": 38
+        },
+        {
+          "product_name": "Toaster",
+          "total_amount": 1768.22,
+          "total_quantity": 78,
+          "avg_unit_price": 23.65,
+          "avg_discount_pct": 6.09,
+          "transaction_count": 32
+        },
+        {
+          "product_name": "T-Shirt",
+          "total_amount": 1026.58,
+          "total_quantity": 92,
+          "avg_unit_price": 12.43,
+          "avg_discount_pct": 7.76,
+          "transaction_count": 29
+        }
+      ]
+    },
+    {
+      "sql": "SELECT * EXCLUDE (pk_gold_id) FROM gold_sales_by_category ORDER BY total_amount DESC LIMIT 15",
+      "columns": [
+        "category",
+        "total_amount",
+        "total_quantity",
+        "avg_unit_price",
+        "avg_discount_pct",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "category": "Electronics",
+          "total_amount": 217474.69,
+          "total_quantity": 495,
+          "avg_unit_price": 476.73,
+          "avg_discount_pct": 5.51,
+          "transaction_count": 167
+        },
+        {
+          "category": "Apparel",
+          "total_amount": 14400.97,
+          "total_quantity": 381,
+          "avg_unit_price": 42.05,
+          "avg_discount_pct": 6.19,
+          "transaction_count": 130
+        },
+        {
+          "category": "Home",
+          "total_amount": 7628.61,
+          "total_quantity": 182,
+          "avg_unit_price": 43.4,
+          "avg_discount_pct": 6.46,
+          "transaction_count": 65
+        },
+        {
+          "category": "Unknown",
+          "total_amount": 3780.19,
+          "total_quantity": 90,
+          "avg_unit_price": 45.37,
+          "avg_discount_pct": 6.33,
+          "transaction_count": 30
+        }
+      ]
+    },
+    {
+      "sql": "SELECT * EXCLUDE (pk_gold_id) FROM gold_sales_by_store_name ORDER BY total_amount DESC LIMIT 15",
+      "columns": [
+        "store_name",
+        "total_amount",
+        "total_quantity",
+        "avg_unit_price",
+        "avg_discount_pct",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "store_name": "Suburb",
+          "total_amount": 65565.05,
+          "total_quantity": 233,
+          "avg_unit_price": 288.06,
+          "avg_discount_pct": 6.59,
+          "transaction_count": 85
+        },
+        {
+          "store_name": "Downtown",
+          "total_amount": 54495.26,
+          "total_quantity": 256,
+          "avg_unit_price": 237.84,
+          "avg_discount_pct": 4.88,
+          "transaction_count": 86
+        },
+        {
+          "store_name": "Mall",
+          "total_amount": 48753.09,
+          "total_quantity": 240,
+          "avg_unit_price": 213.04,
+          "avg_discount_pct": 6.36,
+          "transaction_count": 81
+        },
+        {
+          "store_name": "Airport",
+          "total_amount": 39884.61,
+          "total_quantity": 210,
+          "avg_unit_price": 185.93,
+          "avg_discount_pct": 5.88,
+          "transaction_count": 68
+        },
+        {
+          "store_name": "Online",
+          "total_amount": 34586.45,
+          "total_quantity": 209,
+          "avg_unit_price": 200.34,
+          "avg_discount_pct": 6.11,
+          "transaction_count": 72
+        }
+      ]
+    },
+    {
+      "sql": "SELECT * EXCLUDE (pk_gold_id) FROM gold_sales_by_region ORDER BY total_amount DESC LIMIT 15",
+      "columns": [
+        "region",
+        "total_amount",
+        "total_quantity",
+        "avg_unit_price",
+        "avg_discount_pct",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "region": "North",
+          "total_amount": 89081.71,
+          "total_quantity": 465,
+          "avg_unit_price": 220.75,
+          "avg_discount_pct": 5.44,
+          "transaction_count": 158
+        },
+        {
+          "region": "West",
+          "total_amount": 65565.05,
+          "total_quantity": 233,
+          "avg_unit_price": 288.06,
+          "avg_discount_pct": 6.59,
+          "transaction_count": 85
+        },
+        {
+          "region": "South",
+          "total_amount": 48753.09,
+          "total_quantity": 240,
+          "avg_unit_price": 213.04,
+          "avg_discount_pct": 6.36,
+          "transaction_count": 81
+        },
+        {
+          "region": "East",
+          "total_amount": 39884.61,
+          "total_quantity": 210,
+          "avg_unit_price": 185.93,
+          "avg_discount_pct": 5.88,
+          "transaction_count": 68
+        }
+      ]
+    },
+    {
+      "sql": "SELECT * EXCLUDE (pk_gold_id) FROM gold_sales_monthly ORDER BY 1 LIMIT 15",
+      "columns": [
+        "sales_month",
+        "total_amount",
+        "total_quantity",
+        "avg_unit_price",
+        "avg_discount_pct",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "sales_month": "2025-01",
+          "total_amount": 29331.34,
+          "total_quantity": 123,
+          "avg_unit_price": 211.59,
+          "avg_discount_pct": 5.0,
+          "transaction_count": 35
+        },
+        {
+          "sales_month": "2025-02",
+          "total_amount": 20828.11,
+          "total_quantity": 94,
+          "avg_unit_price": 211.15,
+          "avg_discount_pct": 6.61,
+          "transaction_count": 31
+        },
+        {
+          "sales_month": "2025-03",
+          "total_amount": 20245.27,
+          "total_quantity": 117,
+          "avg_unit_price": 205.06,
+          "avg_discount_pct": 7.09,
+          "transaction_count": 43
+        },
+        {
+          "sales_month": "2025-04",
+          "total_amount": 10230.12,
+          "total_quantity": 72,
+          "avg_unit_price": 166.46,
+          "avg_discount_pct": 6.04,
+          "transaction_count": 24
+        },
+        {
+          "sales_month": "2025-05",
+          "total_amount": 12652.9,
+          "total_quantity": 62,
+          "avg_unit_price": 190.78,
+          "avg_discount_pct": 5.0,
+          "transaction_count": 23
+        },
+        {
+          "sales_month": "2025-06",
+          "total_amount": 15847.61,
+          "total_quantity": 63,
+          "avg_unit_price": 300.02,
+          "avg_discount_pct": 7.17,
+          "transaction_count": 23
+        },
+        {
+          "sales_month": "2025-07",
+          "total_amount": 17539.29,
+          "total_quantity": 101,
+          "avg_unit_price": 190.04,
+          "avg_discount_pct": 5.44,
+          "transaction_count": 34
+        },
+        {
+          "sales_month": "2025-08",
+          "total_amount": 38024.72,
+          "total_quantity": 140,
+          "avg_unit_price": 283.67,
+          "avg_discount_pct": 6.11,
+          "transaction_count": 45
+        },
+        {
+          "sales_month": "2025-09",
+          "total_amount": 24225.61,
+          "total_quantity": 106,
+          "avg_unit_price": 239.77,
+          "avg_discount_pct": 5.14,
+          "transaction_count": 36
+        },
+        {
+          "sales_month": "2025-10",
+          "total_amount": 16420.53,
+          "total_quantity": 77,
+          "avg_unit_price": 256.02,
+          "avg_discount_pct": 6.72,
+          "transaction_count": 29
+        },
+        {
+          "sales_month": "2025-11",
+          "total_amount": 30987.91,
+          "total_quantity": 119,
+          "avg_unit_price": 301.5,
+          "avg_discount_pct": 5.91,
+          "transaction_count": 44
+        },
+        {
+          "sales_month": "2025-12",
+          "total_amount": 6951.05,
+          "total_quantity": 74,
+          "avg_unit_price": 106.5,
+          "avg_discount_pct": 5.0,
+          "transaction_count": 25
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+data/uploads/
+data/bronze/
+data/silver/
+data/gold/
+data/sttm/
+data/profiles/
+data/reports/
+data/traces/
+data/audit/
+data/memory/
+.venv/

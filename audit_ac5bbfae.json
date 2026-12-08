@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-12-07T19:19:35",
+    "run_id": "ac5bbfae-b98f-4049-a21a-f649a80d1c20",
+    "event": "decision",
+    "agent": "orchestrator",
+    "rationale": "Run created for intent: Which product categories and regions drive the most revenue, and how do sales trend by month?"
+  }
+]

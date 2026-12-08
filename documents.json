@@ -1,0 +1,48 @@
+[
+  {
+    "run_id": "ea1f4347-df92-4efb-b1a1-eb6f069af0be",
+    "kind": "intent",
+    "content": "Which product categories and regions drive the most revenue, and how do sales trend by month?",
+    "metadata": {},
+    "stored_at": "2026-12-07T19:18:23"
+  },
+  {
+    "run_id": "ac5bbfae-b98f-4049-a21a-f649a80d1c20",
+    "kind": "intent",
+    "content": "Which product categories and regions drive the most revenue, and how do sales trend by month?",
+    "metadata": {},
+    "stored_at": "2026-12-07T19:19:35"
+  },
+  {
+    "run_id": "ae494590-ab2c-45ad-8040-9add9715b1bf",
+    "kind": "intent",
+    "content": "Which product categories and regions drive the most revenue, and how do sales trend by month?",
+    "metadata": {},
+    "stored_at": "2026-12-07T19:19:42"
+  },
+  {
+    "run_id": "ae494590-ab2c-45ad-8040-9add9715b1bf",
+    "kind": "report",
+    "content": "By product_name, 'Laptop' leads on total_amount with 85,648.32 (35% of the shown total). By category, 'Electronics' leads on total_amount with 217,474.69 (89% of the shown total). By store_name, 'Suburb' leads on total_amount with 65,565.05 (27% of the shown total). By region, 'North' leads on total_amount with 89,081.71 (37% of the shown total). Peak month by total_amount was 2025-08 (38,024.72).",
+    "metadata": {
+      "path": "C:\\Users\\guddhaliwal\\Downloads\\retail-medallion-pipeline\\retail-medallion-pipeline\\data\\reports\\report_ae494590.html"
+    },
+    "stored_at": "2026-12-07T19:20:00"
+  },
+  {
+    "run_id": "4ca172d4-62de-4a96-b195-aeb1c7287206",
+    "kind": "intent",
+    "content": "Which product categories and regions drive the most revenue, and how do sales trend by month?",
+    "metadata": {},
+    "stored_at": "2026-12-07T19:23:23"
+  },
+  {
+    "run_id": "4ca172d4-62de-4a96-b195-aeb1c7287206",
+    "kind": "report",
+    "content": "By product_name, 'Laptop' leads on total_amount with 85,648.32 (35% of the shown total). By category, 'Electronics' leads on total_amount with 217,474.69 (89% of the shown total). By store_name, 'Suburb' leads on total_amount with 65,565.05 (27% of the shown total). By region, 'North' leads on total_amount with 89,081.71 (37% of the shown total). Peak month by total_amount was 2025-08 (38,024.72).",
+    "metadata": {
+      "path": "C:\\Users\\guddhaliwal\\Downloads\\retail-medallion-pipeline\\retail-medallion-pipeline\\data\\reports\\report_4ca172d4.html"
+    },
+    "stored_at": "2026-12-07T19:23:41"
+  }
+]

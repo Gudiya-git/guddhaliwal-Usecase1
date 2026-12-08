@@ -1,0 +1,11 @@
+pandas>=2.1
+pyarrow>=14
+duckdb>=0.10
+plotly>=5.18
+python-dotenv>=1.0
+streamlit>=1.32
+langchain>=1.0
+langchain-core>=0.3
+langgraph>=0.2
+langchain-groq>=0.2
+langchain-google-genai>=2.0

@@ -1,0 +1,18 @@
+source_table,source_column,target_table,target_column,target_type,null_handling,text_normalization,dedupe_key,transformation_logic
+products_bronze,product_id,products_silver,product_id,string,drop_row,strip_upper,Y,trim + upper-case identifier; drop rows with missing id
+products_bronze,product_name,products_silver,product_name,string,fill:Unknown,strip_title,N,"trim whitespace, Title Case, nulls -> 'Unknown'"
+products_bronze,category,products_silver,category,string,fill:Unknown,strip_title,N,"trim whitespace, Title Case, nulls -> 'Unknown'"
+products_bronze,unit_cost,products_silver,unit_cost,float,fill:median,none,N,"strip currency symbols/commas, cast to number, fill nulls with median"
+sales_bronze,transaction_id,sales_silver,transaction_id,string,drop_row,strip_upper,Y,trim + upper-case identifier; drop rows with missing id
+sales_bronze,customer_id,sales_silver,customer_id,string,drop_row,strip_upper,N,trim + upper-case identifier; drop rows with missing id
+sales_bronze,product_id,sales_silver,product_id,string,drop_row,strip_upper,N,trim + upper-case identifier; drop rows with missing id
+sales_bronze,store_id,sales_silver,store_id,string,drop_row,strip_upper,N,trim + upper-case identifier; drop rows with missing id
+sales_bronze,sale_date,sales_silver,sale_date,datetime,drop_row,none,N,standardise mixed date formats to YYYY-MM-DD; drop unparseable
+sales_bronze,quantity,sales_silver,quantity,int,fill:median,none,N,"strip currency symbols/commas, cast to number, fill nulls with median"
+sales_bronze,unit_price,sales_silver,unit_price,float,fill:median,none,N,"strip currency symbols/commas, cast to number, fill nulls with median"
+sales_bronze,discount_pct,sales_silver,discount_pct,int,fill:median,none,N,"strip currency symbols/commas, cast to number, fill nulls with median"
+sales_bronze,total_amount,sales_silver,total_amount,float,fill:median,none,N,"strip currency symbols/commas, cast to number, fill nulls with median"
+stores_bronze,store_id,stores_silver,store_id,string,drop_row,strip_upper,Y,trim + upper-case identifier; drop rows with missing id
+stores_bronze,store_name,stores_silver,store_name,string,fill:Unknown,strip_title,N,"trim whitespace, Title Case, nulls -> 'Unknown'"
+stores_bronze,region,stores_silver,region,string,fill:Unknown,strip_title,N,"trim whitespace, Title Case, nulls -> 'Unknown'"
+stores_bronze,city,stores_silver,city,string,fill:Unknown,strip_title,N,"trim whitespace, Title Case, nulls -> 'Unknown'"

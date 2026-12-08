@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_cost
+P001,Laptop,Electronics,700
+P002,Phone,Electronics,400
+P003,Headphones,  electronics ,60
+P004,Monitor,Electronics,150
+P005,Tablet,Electronics,250
+P006,T-Shirt,Apparel,8
+P007,Jeans,Apparel,20
+P008,Jacket,APPAREL,45
+P009,Sneakers,Apparel,35
+P010,Coffee Maker,Home,40
+P011,Blender,,30
+P012,Toaster,Home,15

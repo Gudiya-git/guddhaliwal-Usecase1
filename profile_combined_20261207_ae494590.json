@@ -1,0 +1,263 @@
+{
+  "run_id": "ae494590-ab2c-45ad-8040-9add9715b1bf",
+  "created": "2026-12-07T19:19:46",
+  "files": {
+    "products": {
+      "path": "C:\\Users\\guddhaliwal\\Downloads\\retail-medallion-pipeline\\retail-medallion-pipeline\\data\\sample\\products.csv",
+      "rows": 12,
+      "duplicate_rows": 0,
+      "columns": {
+        "product_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 12,
+          "sample_values": [
+            "P001",
+            "P002",
+            "P003"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "product_name": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 12,
+          "sample_values": [
+            "Laptop",
+            "Phone",
+            "Headphones"
+          ],
+          "semantic_meaning": "descriptive text / category"
+        },
+        "category": {
+          "dtype": "str",
+          "null_count": 1,
+          "null_pct": 8.33,
+          "unique_count": 5,
+          "sample_values": [
+            "Electronics",
+            "  electronics ",
+            "Apparel"
+          ],
+          "semantic_meaning": "descriptive text / category"
+        },
+        "unit_cost": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 12,
+          "sample_values": [
+            "700",
+            "400",
+            "60"
+          ],
+          "semantic_meaning": "monetary value",
+          "min": 8.0,
+          "max": 700.0,
+          "mean": 146.083
+        }
+      }
+    },
+    "sales": {
+      "path": "C:\\Users\\guddhaliwal\\Downloads\\retail-medallion-pipeline\\retail-medallion-pipeline\\data\\sample\\sales.csv",
+      "rows": 420,
+      "duplicate_rows": 20,
+      "columns": {
+        "transaction_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 400,
+          "sample_values": [
+            "T00001",
+            "T00002",
+            "T00003"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "customer_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 79,
+          "sample_values": [
+            "C010",
+            "C005",
+            "C055"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "product_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 12,
+          "sample_values": [
+            "P008",
+            "P002",
+            "P005"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "store_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_values": [
+            "S05",
+            "S01",
+            "S02"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "sale_date": {
+          "dtype": "str",
+          "null_count": 9,
+          "null_pct": 2.14,
+          "unique_count": 336,
+          "sample_values": [
+            "2025-11-30",
+            "2025-09-17",
+            "Feb 16, 2025"
+          ],
+          "semantic_meaning": "date"
+        },
+        "quantity": {
+          "dtype": "float64",
+          "null_count": 15,
+          "null_pct": 3.57,
+          "unique_count": 5,
+          "sample_values": [
+            "3.0",
+            "1.0",
+            "4.0"
+          ],
+          "semantic_meaning": "quantity",
+          "min": 1.0,
+          "max": 5.0,
+          "mean": 2.941
+        },
+        "unit_price": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 395,
+          "sample_values": [
+            "79.83",
+            "593.14",
+            "377.27"
+          ],
+          "semantic_meaning": "monetary value",
+          "min": 10.46,
+          "max": 1256.64,
+          "mean": 223.611
+        },
+        "discount_pct": {
+          "dtype": "float64",
+          "null_count": 10,
+          "null_pct": 2.38,
+          "unique_count": 4,
+          "sample_values": [
+            "10.0",
+            "0.0",
+            "15.0"
+          ],
+          "semantic_meaning": "quantity",
+          "min": 0.0,
+          "max": 15.0,
+          "mean": 5.866
+        },
+        "total_amount": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 398,
+          "sample_values": [
+            "215.54",
+            "593.14",
+            "1509.08"
+          ],
+          "semantic_meaning": "monetary value"
+        }
+      }
+    },
+    "stores": {
+      "path": "C:\\Users\\guddhaliwal\\Downloads\\retail-medallion-pipeline\\retail-medallion-pipeline\\data\\sample\\stores.csv",
+      "rows": 5,
+      "duplicate_rows": 0,
+      "columns": {
+        "store_id": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_values": [
+            "S01",
+            "S02",
+            "S03"
+          ],
+          "semantic_meaning": "identifier / key"
+        },
+        "store_name": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_values": [
+            "Downtown",
+            "Mall",
+            "Airport"
+          ],
+          "semantic_meaning": "descriptive text / category"
+        },
+        "region": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_values": [
+            "north",
+            "SOUTH",
+            "East "
+          ],
+          "semantic_meaning": "descriptive text / category"
+        },
+        "city": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 4,
+          "sample_values": [
+            "Chicago",
+            "Houston",
+            "Boston"
+          ],
+          "semantic_meaning": "descriptive text / category"
+        }
+      }
+    }
+  },
+  "join_keys": [
+    {
+      "key": "product_id",
+      "tables": [
+        "products",
+        "sales"
+      ]
+    },
+    {
+      "key": "store_id",
+      "tables": [
+        "sales",
+        "stores"
+      ]
+    }
+  ],
+  "quality_notes": [
+    "products.category: 8.33% nulls",
+    "sales: 20 fully duplicated rows"
+  ]
+}
